@@ -9,3 +9,5 @@ menos?
 menos por cada hora más en redes.
 
 **Historia en Tableau:** [Ver historia](link)
+
+**Dashboard con IA:** [Enlace](https://liscabello.github.io/historia-equipo30-prueba/)
