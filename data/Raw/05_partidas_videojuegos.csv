@@ -1,0 +1,506 @@
+id_partida,fecha,dia_semana,jugador,edad_jugador,juego,genero_juego,plataforma,minutos_jugados,puntaje,resultado
+G0293,2026-10-15,Jueves,J045,10,Leyendas del Ande,Aventura,Celular,43.0,1445,Derrota
+G0046,2026-09-28,Lunes,J050,15,Leyendas del Ande,Aventura,Celular,31.0,1362,Derrota
+G0155,2026-10-14,Miércoles,J018,10,Leyendas del Ande,Aventura,Celular,36.0,2246,Derrota
+G0207,2026-09-06,Domingo,J035,18,Torre de Puzzles,Puzzle,Consola,29.0,,Victoria
+G0108,2026-09-04,Viernes,J019,11,Torre de Puzzles,Puzzle,Consola,11.0,1054,Victoria
+G0105,2026-09-15,Martes,J031,14,Carreras Turbo,Carreras,Consola,7.0,0,Victoria
+G0219,2026-10-21,Miércoles,J011,12,Torre de Puzzles,Puzzle,Celular,25.0,693,Victoria
+G0063,2026-10-27,Martes,J057,13,Batalla Galáctica,Shooter, Celular,13.0,853,Victoria
+G0343,2026-09-11,Viernes,J013,14,Leyendas del Ande,Aventura,Celular,40.0,2205,Abandono
+G0495,2026-09-18,Viernes,J013,,Batalla Galáctica,Shooter,Consola,23.0,0,Derrota
+G0107,2026-09-18,Viernes,J017,18,Leyendas del Ande,Aventura,PC,41.0,1220,Victoria
+G0402,2026-09-10,Jueves,J008,18,Reino de Bloques,Construcción,PC,53.0,3808,Derrota
+G0416,2026-09-23,Miércoles,J010,11,Reino de Bloques,Construcción,PC,45.0,1469,Derrota
+G0093,2026-09-28,Lunes,J049,14,Batalla Galáctica,Shooter,Celular,43.0,809,Abandono
+G0306,2026-10-17,Sábado,J011,12,Torre de Puzzles,Puzzle,Consola,46.0,2120,Victoria
+G0290,2026-09-05,Sábado,J042,16,Batalla Galáctica,Shooter,Celular,9.0,0,Abandono
+G0189,2026-10-07,Miércoles,J043,17,Batalla Galáctica,Shooter,Celular,36.0,2718,Victoria
+G0195,2026-10-04,Domingo,J057,13,Batalla Galáctica,Shooter,PC,18.0,1082,Victoria
+G0217,2026-09-22,Martes,J016,17,Batalla Galáctica,Shooter,Consola,13.0,1384,Victoria
+G0167,2026-10-18,Domingo,J012,13,Carreras Turbo,Carreras,PC,20.0,411,Victoria
+G0126,2026-10-04,Domingo,J011,12,Fútbol Pro 26,Deportes,Consola,14.0,0,Derrota
+G0406,2026-10-30,Viernes,J023,,Reino de Bloques,Construcción,Celular,43.0,0,Victoria
+G0317,2026-10-06,Martes,J054,,Carreras Turbo,Carreras,Celular,6.0,0,Victoria
+G0122,2026-09-21,Lunes,J027,10,Fútbol Pro 26,Deportes,PC,16.0,505,Derrota
+G0152,2026-10-03,Sábado,J017,18,Carreras Turbo,Carreras,Consola,15.0,164,Victoria
+G0204,2026-10-19,Lunes,J028,11,Leyendas del Ande,Aventura,Celular,58.0,2863,Victoria
+G0028,2026-09-30,Miércoles,J016,17,Reino de Bloques,Construcción,Celular,22.0,633,Derrota
+G0125,2026-09-23,Miércoles,J047,12,Reino de Bloques,Construcción,Celular,64.0,2630,Victoria
+G0451,2026-10-04,Domingo,J055,11,Leyendas del Ande,Aventura,Celular,25.0,2128,Victoria
+G0021,2026-09-08,Martes,J025,17,Reino de Bloques,Construcción,Celular,50.0,3080,Abandono
+G0019,2026-10-22,Jueves,J027,10,Carreras Turbo,Carreras,consola,32.0,2141,Derrota
+G0305,2026-10-12,Lunes,J018,10,Torre de Puzzles,Puzzle,PC,14.0,0,Derrota
+G0210,2026-10-16,Viernes,J007,17,Batalla Galáctica,Shooter,Consola,35.0,2228,Abandono
+G0473,2026-09-24,Jueves,J015,16,Batalla Galáctica,Shooter,Celular,9.0,148,Derrota
+G0252,2026-09-23,Miércoles,J029,12,Reino de Bloques,Construcción,Celular,49.0,2866,Victoria
+G0438,2026-09-06,Domingo,J043,17,Torre de Puzzles,Puzzle,Consola,2,143,Abandono
+G0464,01/10/2026,Jueves,J015,16,Leyendas del Ande,Aventura,Celular,77.0,3500,Derrota
+G0159,2026-09-24,Jueves,J008,18,Reino de Bloques,Construcción,PC,52.0,937,Victoria
+G0471,2026-09-02,Miércoles,J025,17,Torre de Puzzles,Puzzle,Celular,17.0,2022,Derrota
+G0499,2026-10-14,Miércoles,J045,10,Leyendas del Ande,Aventura,Celular,26.0,1417,Victoria
+G0172,2026-10-05,Lunes,J054,10,Reino de Bloques,Construcción,Celular,57.0,2614,Derrota
+G0054,2026-10-04,Domingo,J057,13,Torre de Puzzles,Puzzle,Celular,3.0,0,Derrota
+G0363,2026-10-24,Sábado,J010,11,Batalla Galáctica,Shooter,Consola,11.0,561,Victoria
+G0200,2026-09-30,Miércoles,J032,15,Fútbol Pro 26,Deportes,Consola,46.0,2521,Victoria
+G0123,2026-10-06,Martes,J036,10,Carreras Turbo,Carreras,Celular,14.0,30,Victoria
+G0494,2026-10-04,Domingo,J004,14,Batalla Galáctica,Shooter,PC,48.0,2491,Derrota
+G0442,2026-10-24,Sábado,J038,,Fútbol Pro 26,Deportes,Celular,25.0,0,Victoria
+G0052,2026-10-17,Sábado,J038,12,Batalla Galáctica,Shooter,Celular,20.0,0,Derrota
+G0305,2026-10-12,Lunes,J018,10,Torre de Puzzles,Puzzle,PC,14.0,0,Derrota
+G0467,2026-10-12,Lunes,J040,14,Torre de Puzzles,Puzzle,Celular,3.0,527,Abandono
+G0474,2026-09-16,Miércoles,J045,10,Batalla Galáctica,Shooter,PC,18.0,2066,Victoria
+G0003,2026-09-15,Martes,J003,13,Reino de Bloques,Construcción,Celular,32.0,2214,Victoria
+G0153,2026-09-04,Viernes,J046,11,Carreras Turbo,Carreras,PC,33.0,2528,Victoria
+G0322,2026-09-28,Lunes,J057,13,Carreras Turbo,Carreras,PC,19.0,1110,Derrota
+G0469,2026-10-01,Jueves,J012,13,Torre de Puzzles,Puzzle,Celular,22.0,1362,Derrota
+G0452,2026-10-29,Jueves,J004,14,Torre de Puzzles,Puzzle,Celular,20.0,16,Derrota
+G0203,2026-09-07,Lunes,J010,11,Reino de Bloques,Construcción,Consola,31.0,3205,Victoria
+G0299,2026-10-08,Jueves,J014,15,Carreras Turbo,Carreras,Celular,9.0,,Derrota
+G0031,2026-10-08,Jueves,J008,18,Carreras Turbo,Carreras,Consola,25.0,1077,Victoria
+G0083,2026-09-26,Sábado,J002,12,Carreras Turbo,Carreras,Celular,19.0,1203,Victoria
+G0466,2026-09-09,Miércoles,J059,15,Carreras Turbo,Carreras,Celular,22.0,0,Victoria
+G0273,2026-10-27,Martes,J001,11,Reino de Bloques,Construcción,Celular,70.0,2046,Derrota
+G0415,2026-10-05,Lunes,J053,18,Torre de Puzzles,Puzzle,Celular,17.0,48,Derrota
+G0247,2026-09-16,Miércoles,J006,16,Batalla Galáctica,Shooter,Celular,35.0,1509,Victoria
+G0238,2026-09-25,Viernes,J022,14,Leyendas del Ande,Aventura,Celular,33.0,1619,Derrota
+G0479,2026-09-24,Jueves,J039,13,Carreras Turbo,Carreras,Celular,42.0,1950,Derrota
+G0405,2026-10-22,Jueves,J001,11,,Carreras,Celular,20.0,1254,Derrota
+G0357,2026-10-15,Jueves,J015,16,Fútbol Pro 26,Deportes,Celular,30.0,1079,Abandono
+G0314,23/10/2026,Viernes,J019,11,Torre de Puzzles,Puzzle,PC,22.0,2129,Derrota
+G0326,2026-10-07,Miércoles,J022,14,Reino de Bloques,Construcción,Celular,40.0,1099,Derrota
+G0033,2026-10-05,Lunes,J059,15,Leyendas del Ande,Aventura,Consola,18.0,0,Victoria
+G0103,2026-10-21,Miércoles,J052,17,Reino de Bloques,Construcción,Consola,32.0,1944,Derrota
+G0211,2026-10-16,Viernes,J060,16,Reino de Bloques,Construcción,Celular,41.0,1414,Victoria
+G0001,2026-10-25,Domingo,J001,11,Leyendas del Ande,Aventura,Celular,42.0,1283,Derrota
+G0280,2026-09-22,Martes,J047,12,Leyendas del Ande,Aventura,Celular,37.0,3579,Victoria
+G0150,2026-10-06,Martes,J019,11,Leyendas del Ande,Aventura,Consola,21.0,2125,Victoria
+G0339,2026-09-10,Jueves,J024,16,Carreras Turbo,Carreras,Celular,19.0,0,Derrota
+G0491,2026-10-25,Domingo,J037,11,Batalla Galáctica,Shooter,Celular,7.0,,Derrota
+G0395,2026-09-21,Lunes,J016,17,Fútbol Pro 26,Deportes,Celular,32.0,2337,Derrota
+G0040,2026-10-12,Lunes,J060,16,Fútbol Pro 26,Deportes,Celular,2,241,Derrota
+G0025,2026-10-25,Domingo,J037,11,Batalla Galáctica,Shooter,Celular,36.0,0,Abandono
+G0413,2026-10-06,Martes,J038,12,Reino de Bloques,Construcción,Consola,26.0,96,Derrota
+G0055,2026-09-24,Jueves,J012,13,Carreras Turbo,Carreras,Celular,30.0,293,Victoria
+G0165,2026-10-19,Lunes,J057,13,Torre de Puzzles,Puzzle,Celular,40.0,2647,Derrota
+G0232,2026-09-21,Lunes,J001,11,Fútbol Pro 26,Deportes,Celular,"27,0",2540,Victoria
+G0269,2026-10-25,Domingo,J017,18,Carreras Turbo,Carreras,PC,22.0,661,Derrota
+G0129,2026-10-15,Jueves,J038,12,Reino de Bloques,Construcción,Celular,38.0,1594,Derrota
+G0213,2026-09-03,Jueves,J057,13,Reino de Bloques,Construcción,PC,29.0,616,Derrota
+G0114,2026-10-03,Sábado,J059,15,Batalla Galáctica,Shooter,Celular,29.0,2166,Derrota
+G0104,2026-10-15,Jueves,J050,15,Leyendas del Ande,Aventura,Celular,53.0,4097,Derrota
+G0187,2026-10-02,Viernes,J019,11,Batalla Galáctica,Shooter,Consola,5.0,0,Victoria
+G0178,2026-10-12,Lunes,J056,12,Torre de Puzzles,Puzzle,PC,32.0,2641,Victoria
+G0458,2026-10-04,Domingo,J028,11,Fútbol Pro 26,Deportes,Celular,6.0,1254,Derrota
+G0100,2026-10-15,Jueves,J040,14,Torre de Puzzles,Puzzle,Celular,28.0,1588,Victoria
+G0231,2026-09-17,Jueves,J054,10,,Deportes,Celular,24.0,1872,Derrota
+G0272,2026-09-04,Viernes,J009,10,Carreras Turbo,Carreras,Celular,35.0,,Victoria
+G0408,2026-10-21,Miércoles,J029,12,Batalla Galáctica,Shooter,Celular,24.0,1188,Victoria
+G0118,2026-09-07,Lunes,J026,18,Leyendas del Ande,Aventura,Celular,46.0,1743,Derrota
+G0161,2026-10-01,Jueves,J021,13,Torre de Puzzles,Puzzle,Consola,40.0,1934,Derrota
+G0077,2026-10-11,Domingo,J037,11,Fútbol Pro 26,Deportes,Consola,20.0,2141,Abandono
+G0337,2026-10-14,Miércoles,J004,14,Batalla Galáctica,Shooter,PC,29.0,1564,Abandono
+G0327,2026-09-07,Lunes,J057,13,Reino de Bloques,Construcción,Celular,43.0,1562,Victoria
+G0355,2026-09-16,Miércoles,J015,16,Reino de Bloques,Construcción,PC,35.0,0,Derrota
+G0066,2026-10-08,Jueves,J046,11,Batalla Galáctica,Shooter,Celular,32.0,1918,Derrota
+G0045,2026-09-18,Viernes,J026,18,Torre de Puzzles,Puzzle,PC,34.0,988,Derrota
+G0439,2026-09-16,Miércoles,J038,12,Torre de Puzzles,Puzzle,PC,20.0,2047,Abandono
+G0095,2026-10-17,Sábado,J044,18,Leyendas del Ande,Aventura,Consola,48.0,2676,Derrota
+G0158,2026-10-28,Miércoles,J054,10,Carreras Turbo,Carreras,Consola,16.0,1241,Victoria
+G0079,2026-09-19,Sábado,J020,12,Fútbol Pro 26,Deportes,PC,24.0,1361,Victoria
+G0373,2026-10-14,Miércoles,J003,13,Carreras Turbo,Carreras,Celular,20.0,1206,Abandono
+G0391,2026-10-05,Lunes,J039,13,Carreras Turbo,Carreras,Consola,24.0,1019,Derrota
+G0292,2026-09-15,Martes,J020,12,TORRE DE PUZZLES,Puzzle,Consola,24.0,2871,Derrota
+G0347,2026-10-04,Domingo,J023,15,Fútbol Pro 26,Deportes,Consola,27.0,1521,Derrota
+G0244,2026-10-23,Viernes,J034,17,Batalla Galáctica,Shooter,Celular,32.0,2217,Derrota
+G0450,2026-10-20,Martes,J055,11,Fútbol Pro 26,Deportes,Consola,13.0,,Derrota
+G0403,2026-09-02,Miércoles,J027,10,Fútbol Pro 26,Deportes,Celular,3.0,241,Derrota
+G0497,2026-09-17,Jueves,J050,15,Carreras Turbo,Carreras,Consola,12.0,0,Victoria
+G0419,2026-10-20,Martes,J020,12,Carreras Turbo,Carreras,PC,26.0,0,Derrota
+G0338,2026-09-04,Viernes,J037,11,Carreras Turbo,Carreras,Consola,26.0,1936,Victoria
+G0421,2026-09-22,Martes,J048,13,Carreras Turbo,Carreras,Celular,24.0,1021,Victoria
+G0242,2026-09-12,Sábado,J022,14,Carreras Turbo,Carreras,PC,3.0,1623,Derrota
+G0344,2026-10-03,Sábado,J060,16,Batalla Galáctica,Shooter,Celular,15.0,1665,Abandono
+G0067,2026-09-11,Viernes,J029,12,Batalla Galáctica,Shooter,Celular,23.0,2131,Abandono
+G0456,2026-09-21,Lunes,J012,13,Batalla Galáctica,Shooter,PC,27.0,0,Abandono
+G0392,2026-10-06,Martes,J055,11,Batalla Galáctica,Shooter,Celular,18.0,326,Derrota
+G0064,2026-09-16,Miércoles,J010,11,Carreras Turbo,Carreras,Celular,7.0,1402,Abandono
+G0137,2026-10-29,Jueves,J019,11,Fútbol Pro 26,Deportes,Consola,22.0,920,Victoria
+G0168,2026-09-10,Jueves,J049,14,Batalla Galáctica,Shooter,celular,43.0,2027,Victoria
+G0047,2026-10-06,Martes,J019,11,Torre de Puzzles,Puzzle,Celular,12.0,200,Derrota
+G0071,2026-10-28,Miércoles,J024,16,Leyendas del Ande,Aventura,Celular,23.0,696,Derrota
+G0177,2026-10-03,Sábado,J012,13,Carreras Turbo,Carreras,PC,27.0,947,Derrota
+G0074,2026-09-06,Domingo,J006,16,Leyendas del Ande,Aventura,Celular,36.0,2155,Abandono
+G0267,2026-10-30,Viernes,J020,12,Torre de Puzzles,Puzzle,Celular,33.0,3575,Derrota
+G0017,2026-09-07,Lunes,J046,11,Fútbol Pro 26,Deportes,Celular,63.0,3359,Victoria
+G0184,2026-09-17,Jueves,J053,18,Carreras Turbo,Carreras,Consola,10.0,0,Derrota
+G0287,2026-09-20,Domingo,J037,11,Batalla Galáctica,Shooter,PC,10.0,655,Derrota
+G0468,2026-10-06,Martes,J039,13,Leyendas del Ande,Aventura,Celular,18.0,2373,Victoria
+G0423,2026-10-27,Martes,J012,13,Batalla Galáctica,Shooter,Celular,8.0,,Victoria
+G0044,2026-10-15,Jueves,J026,18,Torre de Puzzles,Puzzle,Consola,29.0,1413,Victoria
+G0356,2026-10-28,Miércoles,J059,15,Torre de Puzzles,Puzzle,Celular,3.0,0,Derrota
+G0375,2026-10-11,Domingo,J048,13,Leyendas del Ande,Aventura,PC,69.0,2657,Victoria
+G0411,2026-09-20,Domingo,J025,17,Batalla Galáctica,Shooter,Celular,36.0,3064,Victoria
+G0175,2026-09-30,Miércoles,J029,12,Leyendas del Ande,Aventura,Consola,32.0,638,Derrota
+G0111,2026-09-17,Jueves,J011,12,Fútbol Pro 26,Deportes,Celular,6.0,0,Abandono
+G0218,2026-09-04,Viernes,J050,15,Fútbol Pro 26,Deportes,Celular,17.0,1331,Abandono
+G0132,2026-09-04,Viernes,J015,16,Carreras Turbo,Carreras,Celular,8.0,711,Victoria
+G0414,2026-10-19,Lunes,J014,15,Fútbol Pro 26,Deportes,Celular,2,0,Derrota
+G0131,2026-10-20,Martes,J048,13,,Aventura,Celular,40.0,1389,Derrota
+G0181,2026-09-25,Viernes,J024,16,Carreras Turbo,Carreras,Consola,28.0,1415,Victoria
+G0312,2026-09-05,Sábado,J050,15,Batalla Galáctica,Shooter,Celular,18.0,1935,Derrota
+G0246,2026-09-15,Martes,J045,10,Batalla Galáctica,Shooter,PC,41.0,501,Derrota
+G0330,2026-09-05,Sábado,J017,18,Reino de Bloques,Construcción,PC,28.0,1413,Derrota
+G0245,2026-10-11,Domingo,J034,17,Torre de Puzzles,Puzzle,Celular,30.0,7,Derrota
+G0197,2026-09-03,Jueves,J040,14,Leyendas del Ande,Aventura,Consola,7.0,0,Derrota
+G0230,2026-10-22,Jueves,J059,15,Fútbol Pro 26,Deportes,PC,22.0,3249,Derrota
+G0050,2026-10-13,Martes,J017,18,Reino de Bloques,Construcción,Consola,29.0,704,Victoria
+G0185,2026-09-09,Miércoles,J042,16,Reino de Bloques,Construcción,PC,45.0,1060,Derrota
+G0331,2026-10-08,Jueves,J023,15,Carreras Turbo,Carreras,PC,15.0,2395,Victoria
+G0393,2026-09-13,Domingo,J009,10,Fútbol Pro 26,Deportes,Celular,23.0,0,Derrota
+G0068,2026-10-01,Jueves,J007,17,Carreras Turbo,Carreras,PC,43.0,822,Victoria
+G0372,2026-09-15,Martes,J032,15,Carreras Turbo,Carreras,PC,26.0,1533,Derrota
+G0475,2026-09-14,Lunes,J004,14,Torre de Puzzles,Puzzle,Celular,18.0,1433,Victoria
+G0160,2026-10-21,Miércoles,J051,16,Leyendas del Ande,Aventura,PC,33.0,0,Victoria
+G0145,2026-09-18,Viernes,J059,15,Fútbol Pro 26,Deportes,Celular,19.0,462,Derrota
+G0102,2026-09-11,Viernes,J032,15,Batalla Galáctica,Shooter,Celular,23.0,290,Derrota
+G0262,2026-09-27,Domingo,J036,10,Torre de Puzzles,Puzzle,Celular,15.0,0,Derrota
+G0251,2026-09-17,Jueves,J029,12,Leyendas del Ande,Aventura,Celular,50.0,1707,Derrota
+G0399,2026-10-12,Lunes,J041,15,Leyendas del Ande,Aventura,PC,38.0,1283,Victoria
+G0277,2026-10-08,Jueves,J009,10,Fútbol Pro 26,Deportes,Consola,12.0,914,Victoria
+G0281,2026-10-19,Lunes,J007,17,Batalla Galáctica,Shooter,consola,22.0,373,Derrota
+G0394,2026-10-21,Miércoles,J028,11,carreras turbo,Carreras,Celular,2,0,Victoria
+G0135,2026-10-11,Domingo,J049,14, Fútbol Pro 26,Deportes,PC,54.0,920,Abandono
+G0037,2026-09-06,Domingo,J060,16,Fútbol Pro 26,Deportes,PC,24.0,1281,Abandono
+G0194,2026-10-09,Viernes,J051,16,Batalla Galáctica,Shooter,Celular,24.0,1431,Derrota
+G0143,2026-10-04,Domingo,J018,10,Carreras Turbo,Carreras,Celular,23.0,404,Victoria
+G0309,2026-09-21,Lunes,J031,14,Reino de Bloques,Construcción,Consola,36.0,63,Derrota
+G0286,2026-09-10,Jueves,J056,12,Reino de Bloques,Construcción,Consola,49.0,2740,Derrota
+G0141,2026-10-28,Miércoles,J044,18,Reino de Bloques,Construcción,Celular,49.0,1070,Victoria
+G0088,2026-09-04,Viernes,J030,13,Batalla Galáctica,Shooter,Celular,25.0,2090,Victoria
+G0233,2026-09-11,Viernes,J029,12,Carreras Turbo,Carreras,Celular,23.0,658,Victoria
+G0476,2026-09-22,Martes,J031,14,Torre de Puzzles,Puzzle,Celular,9.0,494,Derrota
+G0431,2026-10-29,Jueves,J027,10,Fútbol Pro 26,Deportes,PC,31.0,2204,Victoria
+G0261,2026-10-15,Jueves,J025,17,Fútbol Pro 26,Deportes,PC,22.0,1761,Derrota
+G0447,2026-09-07,Lunes,J011,12,Fútbol Pro 26,Deportes,PC,7.0,604,Abandono
+G0042,2026-09-28,Lunes,J040,14,Batalla Galáctica,Shooter,celular,14.0,297,Victoria
+G0341,2026-10-29,Jueves,J059,15,Fútbol Pro 26,Deportes,Celular,6.0,489,Victoria
+G0090,2026-10-10,Sábado,J024,16,Reino de Bloques,Construcción,Celular,"43,0",2558,Victoria
+G0430,2026-09-28,Lunes,J012,13,Leyendas del Ande,Aventura,Celular,13.0,0,Derrota
+G0265,2026-09-14,Lunes,J022,14,Batalla Galáctica,Shooter,Celular,23.0,2232,Victoria
+G0498,2026-09-24,Jueves,J044,18,Torre de Puzzles,Puzzle,PC,12.0,0,Derrota
+G0164,2026-09-20,Domingo,J047,12,Batalla Galáctica,Shooter,PC,5.0,0,Victoria
+G0359,2026-09-10,Jueves,J018,10,Torre de Puzzles,Puzzle,Celular,45.0,2418,Victoria
+G0016,2026-10-07,Miércoles,J029,12,Batalla Galáctica,Shooter,Consola,22.0,25,Derrota
+G0140,2026-10-06,Martes,J037,11,Batalla Galáctica,Shooter,PC,16.0,210,Victoria
+G0065,2026-10-27,Martes,J047,12,Leyendas del Ande,Aventura,Celular,40.0,1347,Victoria
+G0034,2026-10-08,Jueves,J032,15,Leyendas del Ande,Aventura,Celular,52.0,3735,Victoria
+G0454,2026-10-22,Jueves,J058,14,Torre de Puzzles,Puzzle,Celular,13.0,600,Derrota
+G0154,2026-10-21,Miércoles,J041,15,Carreras Turbo,Carreras,Celular,12.0,502,Derrota
+G0128,2026-10-08,Jueves,J009,10,Leyendas del Ande,Aventura,Celular,38.0,1314,Derrota
+G0445,2026-10-18,Domingo,J016,17,Reino de Bloques,Construcción,Celular,39.0,2434,Derrota
+G0060,2026-09-10,Jueves,J020,12,Torre de Puzzles,Puzzle,Celular,25.0,881,Derrota
+G0457,2026-09-09,Miércoles,J017,18,Fútbol Pro 26,Deportes,Celular,11.0,836,Derrota
+G0214,2026-09-17,Jueves,J059,15,Fútbol Pro 26,Deportes,Celular,14.0,0,Abandono
+G0237,2026-10-27,Martes,J029,12,Torre de Puzzles,Puzzle,Consola,18.0,0,Derrota
+G0012,2026-09-17,Jueves,J057,13,Torre de Puzzles,Puzzle,Celular,25.0,1535,Victoria
+G0303,2026-10-06,Martes,J053,18,Batalla Galáctica,Shooter,PC,12.0,714,Derrota
+G0069,2026-10-15,Jueves,J046,11,Reino de Bloques,Construcción,Celular,55.0,1480,Derrota
+G0263,2026-10-27,Martes,J021,13,,Construcción,Celular,28.0,2664,Victoria
+G0120,2026-10-09,Viernes,J029,12,Fútbol Pro 26,Deportes,Celular,11.0,285,Victoria
+G0056,2026-10-04,Domingo,J021,13,Torre de Puzzles,Puzzle,Celular,6.0,186,Victoria
+G0094,2026-09-06,Domingo,J060,16,Torre de Puzzles,Puzzle,PC,17.0,622,Victoria
+G0061,2026-10-22,Jueves,J037,11,Batalla Galáctica,Shooter,Consola,9.0,73,Derrota
+G0449,2026-09-19,Sábado,J033,16,Reino de Bloques,Construcción,Celular,26.0,1447,Derrota
+G0382,2026-10-21,Miércoles,J023,15,Fútbol Pro 26,Deportes,Celular,18.0,1418,Derrota
+G0482,2026-10-15,Jueves,J010,11,Reino de Bloques,Construcción,PC,31.0,1161,Derrota
+G0335,2026-09-29,Martes,J048,13,Torre de Puzzles,Puzzle,PC,18.0,771,Derrota
+G0221,2026-09-11,Viernes,J021,13,Torre de Puzzles,Puzzle,Celular,31.0,651,Victoria
+G0367,2026-10-08,Jueves,J046,11,Batalla Galáctica,Shooter,Consola,48.0,1308,Victoria
+G0315,2026-09-20,Domingo,J059,15,,Construcción,PC,59.0,2701,Derrota
+G0298,2026-10-30,Viernes,J033,16,Reino de Bloques,Construcción,Consola,35.0,2747,Victoria
+G0223,2026-09-05,Sábado,J058,14,Carreras Turbo,Carreras,PC,17.0,388,Derrota
+G0006,2026-10-09,Viernes,J039,13,Fútbol Pro 26,Deportes,Celular,23.0,0,Derrota
+G0300,2026-10-04,Domingo,J012,13,Reino de Bloques,Construcción,Celular,59.0,2585,Victoria
+G0092,2026-10-06,Martes,J012,13,Fútbol Pro 26,Deportes,Celular,15.0,31,Derrota
+G0478,2026-10-08,Jueves,J043,17,Carreras Turbo,Carreras,Celular,26.0,1229,Victoria
+G0400,2026-10-20,Martes,J032,15,Batalla Galáctica,Shooter,Celular,4.0,755,Victoria
+G0007,2026-09-02,Miércoles,J042,16,Carreras Turbo,Carreras,Consola,30.0,1269,Victoria
+G0186,2026-10-29,Jueves,J017,18,Reino de Bloques,Construcción,Celular,43.0,1881,Derrota
+G0138,2026-09-05,Sábado,J035,18,Torre de Puzzles,Puzzle,Celular,4.0,162,Victoria
+G0215,2026-09-29,Martes,J010,11,Reino de Bloques,Construcción,Consola,49.0,2321,Derrota
+G0279,2026-10-27,Martes,J025,17,Batalla Galáctica,Shooter,Celular,18.0,435,Victoria
+G0425,2026-10-05,Lunes,J030,13,Carreras Turbo,Carreras,Celular,38.0,842,Victoria
+G0106,2026-09-08,Martes,J027,10,Torre de Puzzles,Puzzle,Celular,2,785,Victoria
+G0455,2026-10-16,Viernes,J021,13,Torre de Puzzles,Puzzle,PC,45.0,1469,Victoria
+G0191,2026-09-20,Domingo,J022,14,Carreras Turbo,Carreras,PC,11.0,57,Abandono
+G0084,2026-10-08,Jueves,J055,11,REINO DE BLOQUES,Construcción,Celular,54.0,3068,Derrota
+G0024,2026-09-18,Viernes,J012,13,Carreras Turbo,Carreras,Celular,23.0,984,Victoria
+G0320,2026-10-05,Lunes,J054,10,Torre de Puzzles,Puzzle,Consola,7.0,507,Victoria
+G0048,2026-10-08,Jueves,J053,18,Fútbol Pro 26,Deportes,Celular,37.0,1526,Derrota
+G0127,2026-09-26,Sábado,J052,17,Batalla Galáctica,Shooter,Celular,20.0,1154,Victoria
+G0428,2026-10-30,Viernes,J051,16,Carreras Turbo,Carreras,Celular,18.0,1645,Derrota
+G0097,2026-10-19,Lunes,J021,13,Batalla Galáctica,Shooter,Consola,21.0,0,Victoria
+G0148,2026-09-05,Sábado,J033,16,Torre de Puzzles,Puzzle,Celular,2,0,Abandono
+G0422,2026-10-08,Jueves,J044,18,Fútbol Pro 26,Deportes,Celular,9.0,545,Abandono
+G0441,2026-10-01,Jueves,J013,14,Carreras Turbo,Carreras,PC,2,0,Derrota
+G0462,2026-10-06,Martes,J045,10,Carreras Turbo,Carreras,Celular,15.0,1633,Abandono
+G0018,2026-09-08,Martes,J041,15,Batalla Galáctica,Shooter,Celular,28.0,1366,Derrota
+G0365,2026-10-04,Domingo,J060,16,Leyendas del Ande,Aventura,Celular,52.0,1548,Victoria
+G0139,2026-09-13,Domingo,J012,13,Torre de Puzzles,Puzzle,Consola,9.0,504,Derrota
+G0254,2026-09-18,Viernes,J037,11,Carreras Turbo,Carreras,PC,19.0,683,Derrota
+G0268,2026-09-12,Sábado,J037,11,Torre de Puzzles,Puzzle,Celular,8.0,510,Victoria
+G0266,2026-09-19,Sábado,J055,11,Carreras Turbo,Carreras,Celular,45.0,1486,Victoria
+G0157,2026-09-13,Domingo,J059,15,Reino de Bloques,Construcción,Celular,30.0,1453,Victoria
+G0216,2026-09-15,Martes,J034,17,Carreras Turbo,Carreras,Celular,11.0,448,Victoria
+G0342,2026-09-27,Domingo,J060,16,Batalla Galáctica,Shooter,PC,40.0,1141,Derrota
+G0239,2026-10-02,Viernes,J051,16,Fútbol Pro 26,Deportes,PC,16.0,1851,Victoria
+G0020,2026-09-28,Lunes,J033,16,Carreras Turbo,Carreras,PC,12.0,607,Victoria
+G0434,2026-09-01,Martes,J027,10,Carreras Turbo,Carreras,Celular,24.0,1803,Victoria
+G0374,2026-10-19,Lunes,J040,14,Batalla Galáctica,Shooter,Celular,16.0,0,Victoria
+G0371,2026-10-20,Martes,J016,17,Batalla Galáctica,Shooter,Consola,30.0,2341,Victoria
+G0389,2026-10-14,Miércoles,J059,15,Leyendas del Ande,Aventura,PC,46.0,1396,Derrota
+G0289,2026-09-23,Miércoles,J013,14,Carreras Turbo,Carreras,Celular,6.0,994,Derrota
+G0075,2026-10-13,Martes,J057,13,Fútbol Pro 26,Deportes,PC,16.0,1144,Derrota
+G0176,2026-09-12,Sábado,J054,10,Carreras Turbo,Carreras,Celular,26.0,1330,Derrota
+G0412,2026-10-04,Domingo,J023,15,Reino de Bloques,Construcción,Celular,59.0,2533,Derrota
+G0477,2026-10-24,Sábado,J004,14,Torre de Puzzles,Puzzle,Celular,7.0,351,Victoria
+G0378,2026-10-23,Viernes,J028,11,Batalla Galáctica,Shooter,PC,5.0,45,Derrota
+G0070,2026-09-19,Sábado,J033,16,,Carreras,Consola,"26,0",1769,Victoria
+G0329,2026-09-13,Domingo,J057,13,Carreras Turbo,Carreras,Celular,9.0,205,Derrota
+G0091,2026-09-15,Martes,J027,10,Fútbol Pro 26,Deportes,PC,29.0,1986,Victoria
+G0426,2026-09-13,Domingo,J018,10,Carreras Turbo,Carreras,PC,2,372,Derrota
+G0171,2026-10-26,Lunes,J019,11,Carreras Turbo,Carreras,Celular,11.0,0,Victoria
+G0362,2026-09-14,Lunes,J023,15,Leyendas del Ande,Aventura,Consola,59.0,2736,Victoria
+G0348,2026-10-06,Martes,J030,13,Reino de Bloques,Construcción,Celular,41.0,2408,Derrota
+G0225,10/10/2026,Sábado,J026,18,Reino de Bloques,Construcción,PC,36.0,538,Derrota
+G0163,2026-09-03,Jueves,J050,15,Reino de Bloques,Construcción,PC,41.0,2008,Victoria
+G0354,10/09/2026,Jueves,J031,14,Batalla Galáctica,Shooter,Celular,41.0,2226,Victoria
+G0147,2026-09-01,Martes,J016,17,,Shooter,Celular,29.0,1435,Victoria
+G0288,2026-10-01,Jueves,J046,11,Leyendas del Ande,Aventura,PC,42.0,123,Victoria
+G0377,2026-10-07,Miércoles,J032,15,Carreras Turbo,Carreras,Celular,14.0,0,Derrota
+G0144,2026-09-13,Domingo,J058,14,Batalla Galáctica,Shooter,PC,26.0,994,Abandono
+G0117,2026-09-28,Lunes,J042,16,Reino de Bloques,Construcción,Celular,43.0,1513,Victoria
+G0220,2026-09-06,Domingo,J046,11,Reino de Bloques,Construcción,Celular,11.0,0,Derrota
+G0332,2026-10-05,Lunes,J034,17,Batalla Galáctica,Shooter,Celular,24.0,1862,Abandono
+G0471,2026-09-02,Miércoles,J025,17,Torre de Puzzles,Puzzle,Celular,17.0,2022,Derrota
+G0366,01/09/2026,Martes,J007,17,FÚTBOL PRO 26,Deportes,Celular,18.0,1049,Derrota
+G0301,19/09/2026,Sábado,J055,11,Carreras Turbo,Carreras,Celular,5.0,690,Victoria
+G0173,2026-09-21,Lunes,J031,14,Batalla Galáctica,Shooter,PC,35.0,1716,Derrota
+G0307,2026-09-09,Miércoles,J035,18,Reino de Bloques,Construcción,Celular,43.0,759,Victoria
+G0229,2026-10-14,Miércoles,J009,10,Fútbol Pro 26,Deportes,Celular,20.0,266,Abandono
+G0255,2026-10-08,Jueves,J013,14,Carreras Turbo,Carreras,Celular,30.0,1028,Derrota
+G0297,2026-10-18,Domingo,J054,10,Batalla Galáctica,Shooter,Celular,15.0,0,Victoria
+G0453,2026-09-30,Miércoles,J053,18,Carreras Turbo,Carreras,Celular,22.0,0,Derrota
+G0190,2026-09-25,Viernes,J057,13,Batalla Galáctica,Shooter,Celular,20.0,313,Victoria
+G0436,2026-09-17,Jueves,J041,15,Carreras Turbo,Carreras,PC,14.0,902,Victoria
+G0325,2026-10-12,Lunes,J052,17,Fútbol Pro 26,Deportes,Celular,25.0,515,Victoria
+G0087,2026-09-10,Jueves,J012,13,Batalla Galáctica,Shooter,Celular,35.0,1575,Victoria
+G0002,2026-09-08,Martes,J048,,Leyendas del Ande,Aventura,Consola,51.0,2633,Victoria
+G0390,2026-09-11,Viernes,J009,10,Reino de Bloques,Construcción,Celular,36.0,1117,Victoria
+G0271,2026-10-11,Domingo,J019,11,Torre de Puzzles,Puzzle,Consola,39.0,2919,Derrota
+G0193,2026-10-07,Miércoles,J043,17,Leyendas del Ande,Aventura, PC,26.0,426,Abandono
+G0440,2026-09-19,Sábado,J042,16,Fútbol Pro 26,Deportes,Celular,44.0,1820,Victoria
+G0368,2026-10-15,Jueves,J015,16,Reino de Bloques,Construcción,Consola,48.0,1891,Derrota
+G0082,2026-09-02,Miércoles,J044,18,Carreras Turbo,Carreras,Celular,2,202,Derrota
+G0358,2026-10-10,Sábado,J013,14,Fútbol Pro 26,Deportes,PC,24.0,2437,Derrota
+G0005,2026-09-25,Viernes,J001,11,Torre de Puzzles,Puzzle,Celular,26.0,,Derrota
+G0444,2026-09-29,Martes,J002,12,Torre de Puzzles,Puzzle,Consola,26.0,1363,Victoria
+G0057,2026-09-30,Miércoles,J030,13,Leyendas del Ande,Aventura,PC,5.0,383,Victoria
+G0401,2026-09-22,Martes,J015,16,Batalla Galáctica,Shooter,Celular,22.0,451,Derrota
+G0249,2026-10-21,Miércoles,J047,12,Leyendas del Ande,Aventura,Consola,27.0,233,Derrota
+G0073,2026-09-06,Domingo,J025,17,Leyendas del Ande,Aventura,Consola,51.0,,Victoria
+G0101,2026-10-07,Miércoles,J045,10,Reino de Bloques,Construcción,Consola,24.0,1775,Derrota
+G0169,2026-10-29,Jueves,J058,14,Reino de Bloques,Construcción,CELULAR,30.0,1509,Derrota
+G0409,2026-09-12,Sábado,J035,18,Batalla Galáctica,Shooter,Celular,2,1514,Victoria
+G0240,2026-09-20,Domingo,J018,10,Carreras Turbo,Carreras,Consola,18.0,654,Victoria
+G0387,2026-09-21,Lunes,J002,12,Leyendas del Ande,Aventura,Celular,22.0,134,Abandono
+G0334,2026-09-10,Jueves,J011,12,Batalla Galáctica,Shooter,Celular,34.0,2076,Derrota
+G0424,2026-10-03,Sábado,J033,16,Leyendas del Ande,Aventura,PC,30.0,903,Victoria
+G0076,2026-09-20,Domingo,J027,10,Batalla Galáctica,Shooter,Consola,14.0,1571,Derrota
+G0313,2026-09-16,Miércoles,J042,16,Carreras Turbo,Carreras,PC,34.0,2985,Victoria
+G0294,2026-09-24,Jueves,J053,18,Batalla Galáctica,Shooter,Consola,2,622,Abandono
+G0099,2026-10-05,Lunes,J037,11,Torre de Puzzles,Puzzle,Celular,2,0,Derrota
+G0484,2026-09-19,Sábado,J006,16,Carreras Turbo,Carreras,PC,34.0,788,Victoria
+G0086,2026-09-27,Domingo,J042,16,Reino de Bloques,Construcción,Consola,27.0,2178,Victoria
+G0201,2026-10-27,Martes,J027,10,Fútbol Pro 26,Deportes,Celular,25.0,689,Abandono
+G0295,2026-09-30,Miércoles,J005,15,Carreras Turbo,Carreras,Celular,15.0,549,Victoria
+G0149,2026-10-10,Sábado,J040,14,Batalla Galáctica,Shooter, Celular,13.0,1438,Victoria
+G0259,2026-09-27,Domingo,J023,15,Leyendas del Ande,Aventura,Celular,44.0,2195,Derrota
+G0285,2026-10-09,Viernes,J047,12,Torre de Puzzles,Puzzle,PC,24.0,1886,Derrota
+G0385,2026-09-28,Lunes,J010,11,Carreras Turbo,Carreras,Celular,7.0,0,Victoria
+G0437,2026-10-01,Jueves,J041,15,Batalla Galáctica,Shooter,Celular,21.0,628,Derrota
+G0388,2026-10-04,Domingo,J049,14,Carreras Turbo,Carreras,Celular,14.0,1051,Derrota
+G0026,2026-09-15,Martes,J057,13,Leyendas del Ande,Aventura,Celular,33.0,1040,Derrota
+G0417,2026-09-25,Viernes,J008,18,Torre de Puzzles,Puzzle,Celular,36.0,2395,Derrota
+G0483,2026-09-17,Jueves,J049,14,Torre de Puzzles,Puzzle,Celular,22.0,0,Derrota
+G0234,2026-09-29,Martes,J055,11,Fútbol Pro 26,Deportes,PC,55.0,2033,Victoria
+G0098,13/09/2026,Domingo,J023,15,Reino de Bloques,Construcción,PC,22.0,1136,Derrota
+G0282,2026-09-06,Domingo,J003,13,Torre de Puzzles,Puzzle,Celular,7.0,1674,Victoria
+G0183,2026-10-12,Lunes,J043,17,Leyendas del Ande,Aventura,PC,39.0,648,Victoria
+G0109,2026-09-28,Lunes,J027,10,Batalla Galáctica,Shooter,Consola,21.0,2047,Victoria
+G0448,2026-10-26,Lunes,J013,14,Carreras Turbo,Carreras,Celular,16.0,655,Derrota
+G0035,2026-10-30,Viernes,J013,14,Leyendas del Ande,Aventura,PC,30.0,845,Derrota
+G0361,2026-09-16,Miércoles,J038,12,Carreras Turbo,Carreras,Celular,18.0,1475,Derrota
+G0256,2026-09-01,Martes,J023,,Batalla Galáctica,Shooter,Consola,29.0,2116,Victoria
+G0008,2026-09-30,Miércoles,J046,11,Reino de Bloques,Construcción,Consola,44.0,2665,Victoria
+G0472,2026-10-22,Jueves,J051,16,Leyendas del Ande,Aventura,PC,37.0,1135,Victoria
+G0460,2026-10-01,Jueves,J053,18, Carreras Turbo,Carreras,Consola,18.0,1403,Derrota
+G0463,2026-10-08,Jueves,J013,14,Batalla Galáctica,Shooter,Celular,31.0,1658,Derrota
+G0381,2026-09-18,Viernes,J025,17,Carreras Turbo,Carreras,PC,16.0,,Derrota
+G0053,2026-09-28,Lunes,J035,18,Batalla Galáctica,Shooter,PC,19.0,1291,Victoria
+G0162,2026-09-28,Lunes,J048,13,Fútbol Pro 26,Deportes,PC,11.0,251,Abandono
+G0278,2026-10-09,Viernes,J001,11,Batalla Galáctica,Shooter,Celular,36.0,3185,Victoria
+G0089,2026-09-03,Jueves,J029,12,Fútbol Pro 26,Deportes,Celular,40.0,2523,Abandono
+G0318,2026-10-04,Domingo,J036,10,Leyendas del Ande,Aventura,Celular,28.0,1677,Derrota
+G0443,2026-09-30,Miércoles,J016,17,Fútbol Pro 26,Deportes,Celular,"27,0",1771,Victoria
+G0029,2026-09-04,Viernes,J021,13,Reino de Bloques,Construcción,Celular,30.0,1690,Derrota
+G0156,2026-09-09,Miércoles,J051,16,Reino de Bloques,Construcción,PC,45.0,2051,Abandono
+G0328,2026-10-10,Sábado,J037,11,Reino de Bloques,Construcción,Celular,29.0,337,Victoria
+G0284,2026-09-13,Domingo,J018,10,Leyendas del Ande,Aventura,PC,27.0,2237,Derrota
+G0319,2026-10-21,Miércoles,J050,15,Carreras Turbo,Carreras,PC,30.0,871,Derrota
+G0429,2026-09-08,Martes,J038,12,Reino de Bloques,Construcción,Celular,37.0,1812,Victoria
+G0336,2026-09-05,Sábado,J043,17,Fútbol Pro 26,Deportes,PC,5.0,0,Abandono
+G0142,2026-10-10,Sábado,J021,13,Batalla Galáctica,Shooter,PC,22.0,2000,Victoria
+G0379,2026-09-10,Jueves,J043,17,Reino de Bloques,Construcción,Consola,19.0,556,Derrota
+G0487,2026-09-08,Martes,J012,13,Batalla Galáctica,Shooter,Celular,2,583,Victoria
+G0009,2026-09-06,Domingo,J026,18,Leyendas del Ande,Aventura,Celular,31.0,2437,Derrota
+G0427,2026-09-19,Sábado,J022,14,Carreras Turbo,Carreras,PC,13.0,444,Victoria
+G0235,2026-10-20,Martes,J047,12,batalla galáctica,Shooter,Celular,6.0,0,Derrota
+G0321,2026-10-28,Miércoles,J017,18,Torre de Puzzles,Puzzle,Celular,21.0,708,Victoria
+G0051,2026-10-25,Domingo,J013,14,Reino de Bloques,Construcción,Celular,38.0,1545,Derrota
+G0432,2026-10-18,Domingo,J012,13,Reino de Bloques,Construcción,Consola,38.0,2346,Victoria
+G0011,2026-09-11,Viernes,J043,17,Fútbol Pro 26,Deportes,Celular,11.0,1574,Victoria
+G0274,2026-09-24,Jueves,J018,,Leyendas del Ande,Aventura,Celular,67.0,3919,Victoria
+G0115,2026-09-23,Miércoles,J029,12,Carreras Turbo,Carreras,PC,15.0,526,Derrota
+G0459,2026-10-02,Viernes,J010,11,Torre de Puzzles,Puzzle,Celular,"13,0",1362,Derrota
+G0302,2026-09-08,Martes,J014,15,Leyendas del Ande,Aventura,Celular,35.0,1507,Derrota
+G0179,2026-10-26,Lunes,J001,11,Batalla Galáctica,Shooter,PC,28.0,1375,Victoria
+G0023,2026-09-19,Sábado,J049,14,Batalla Galáctica,Shooter,Celular,20.0,0,Victoria
+G0038,2026-10-09,Viernes,J022,14,Fútbol Pro 26,Deportes,Consola,2,0,Derrota
+G0124,2026-10-12,Lunes,J001,11,Fútbol Pro 26,Deportes,Consola,33.0,1886,Derrota
+G0198,2026-10-22,Jueves,J036,10,Reino de Bloques,Construcción,Celular,37.0,1361,Abandono
+G0121,2026-10-10,Sábado,J007,17,Torre de Puzzles,Puzzle,Celular,29.0,1243,Abandono
+G0353,2026-10-13,Martes,J039,13,Fútbol Pro 26,Deportes,Celular,26.0,484,Victoria
+G0015,2026-09-28,Lunes,J050,15,Torre de Puzzles,Puzzle,Celular,13.0,1385,Derrota
+G0296,2026-09-27,Domingo,J013,14,Batalla Galáctica,Shooter,PC,30.0,0,Derrota
+G0188,2026-09-22,Martes,J041,15,Leyendas del Ande,Aventura,Celular,51.0,2915,Derrota
+G0291,2026-10-23,Viernes,J001,11,Reino de Bloques,Construcción,PC,41.0,839,Victoria
+G0166,2026-09-04,Viernes,J003,13,Reino de Bloques,Construcción,Celular,44.0,1472,Derrota
+G0205,2026-09-22,Martes,J028,11,Fútbol Pro 26,Deportes,Celular,3.0,,Victoria
+G0228,2026-09-14,Lunes,J016,17,Leyendas del Ande,Aventura,Celular,46.0,1101,Derrota
+G0492,2026-09-07,Lunes,J029,12,Fútbol Pro 26,Deportes,PC,27.0,1259,Derrota
+G0250,2026-10-05,Lunes,J052,17,BATALLA GALÁCTICA,Shooter,PC,24.0,589,Derrota
+G0404,2026-10-03,Sábado,J048,13,Carreras Turbo,Carreras,Consola,3.0,0,Victoria
+G0224,2026-09-17,Jueves,J023,15,Carreras Turbo,Carreras,Consola,28.0,0,Derrota
+G0258,2026-10-17,Sábado,J013,14,Reino de Bloques,Construcción,Celular,34.0,1819,Victoria
+G0384,2026-10-01,Jueves,J056,12,Leyendas del Ande,Aventura, Consola,16.0,1607,Abandono
+G0041,2026-09-21,Lunes,J060,,Reino de Bloques,Construcción,Celular,21.0,872,Victoria
+G0146,2026-09-23,Miércoles,J044,18,Torre de Puzzles,Puzzle,Celular,5.0,0,Victoria
+G0340,2026-09-29,Martes,J020,12,Batalla Galáctica,Shooter,Consola,21.0,330,Victoria
+G0112,2026-10-12,Lunes,J026,18,TORRE DE PUZZLES,Puzzle,Celular,23.0,1371,Derrota
+G0078,2026-09-13,Domingo,J011,12,Torre de Puzzles,Puzzle,Consola,47.0,2071,Abandono
+G0030,2026-10-05,Lunes,J005,15,Torre de Puzzles,Puzzle,Consola,12.0,1130,Victoria
+G0369,2026-09-28,Lunes,J043,17,CARRERAS TURBO,Carreras,Consola,18.0,0,Derrota
+G0058,2026-10-18,Domingo,J047,12,Carreras Turbo,Carreras,Celular,37.0,2198,Victoria
+G0398,2026-09-09,Miércoles,J058,14,Fútbol Pro 26,Deportes,PC,22.0,1566,Victoria
+G0485,2026-10-03,Sábado,J043,17,Fútbol Pro 26,Deportes,Consola,21.0,0,Abandono
+G0170,2026-09-23,Miércoles,J026,18,Reino de Bloques,Construcción,Celular,"37,0",3076,Victoria
+G0022,2026-10-22,Jueves,J009,10,CARRERAS TURBO,Carreras,Celular,2,212,Derrota
+G0461,2026-10-04,Domingo,J032,15,Batalla Galáctica,Shooter,Celular,28.0,2053,Victoria
+G0257,2026-10-16,Viernes,J051,16,Fútbol Pro 26,Deportes,Celular,2,0,Abandono
+G0350,2026-10-26,Lunes,J017,18,Carreras Turbo,Carreras,PC,5.0,0,Abandono
+G0500,2026-09-08,Martes,J025,17,Carreras Turbo,Carreras,Celular,30.0,2232,Victoria
+G0352,2026-09-16,Miércoles,J041,15,Torre de Puzzles,Puzzle,PC,2,898,Derrota
+G0333,2026-10-30,Viernes,J008,18,Reino de Bloques,Construcción,Celular,35.0,2126,Derrota
+G0049,2026-09-01,Martes,J024,16,Carreras Turbo,Carreras,Celular,17.0,394,Abandono
+G0133,2026-10-23,Viernes,J048,13,Reino de Bloques,Construcción,Consola,22.0,777,Derrota
+G0036,2026-09-19,Sábado,J042,16,Reino de Bloques,Construcción,Celular,"36,0",1415,Victoria
+G0059,2026-09-04,Viernes,J045,10,Leyendas del Ande,Aventura,Celular,46.0,1893,Abandono
+G0413,2026-10-06,Martes,J038,12,Reino de Bloques,Construcción,Consola,26.0,96,Derrota
+G0004,2026-10-30,Viernes,J041,15,Fútbol Pro 26,Deportes,Celular,35.0,695,Victoria
+G0324,2026-09-16,Miércoles,J036,10,Carreras Turbo,Carreras,Celular,27.0,604,Victoria
+G0493,2026-09-11,Viernes,J004,14,Carreras Turbo,Carreras,Celular,12.0,490,Victoria
+G0433,2026-09-11,Viernes,J052,17,Torre de Puzzles,Puzzle,Consola,5.0,1241,Victoria
+G0027,2026-09-11,Viernes,J032,15,Leyendas del Ande,Aventura,Celular,53.0,3099,Derrota
+G0481,2026-10-05,Lunes,J008,18,Torre de Puzzles,Puzzle,Celular,2,620,Derrota
+G0364,2026-10-20,Martes,J047,12,Fútbol Pro 26,Deportes,Celular,35.0,951,Victoria
+G0085,2026-10-21,Miércoles,J048,13,Carreras Turbo,Carreras,Consola,12.0,72,Victoria
+G0397,2026-10-14,Miércoles,J036,10,Batalla Galáctica,Shooter,Celular,9.0,1418,Victoria
+G0134,2026-09-15,Martes,J060,16,Reino de Bloques,Construcción,Celular,49.0,1550,Derrota
+G0136,2026-09-01,Martes,J036,10,Leyendas del Ande,Aventura,Celular,28.0,1446,Victoria
+G0165,2026-10-19,Lunes,J057,13,Torre de Puzzles,Puzzle,Celular,40.0,2647,Derrota
+G0383,2026-10-11,Domingo,J046,11,Batalla Galáctica,Shooter,Celular,21.0,742,Derrota
+G0096,2026-09-06,Domingo,J042,16,Leyendas del Ande,Aventura,Celular,"55,0",2832,Abandono
+G0151,2026-09-27,Domingo,J039,13,Torre de Puzzles,Puzzle,Celular,29.0,0,Derrota
+G0346,2026-10-25,Domingo,J040,14,Batalla Galáctica,Shooter,Celular,14.0,0,Victoria
+G0080,2026-09-20,Domingo,J030,13,Torre de Puzzles,Puzzle,Celular,15.0,1479,Victoria
+G0243,2026-09-13,Domingo,J004,14,Reino de Bloques,Construcción,PC,43.0,2285,Victoria
+G0360,2026-10-05,Lunes,J048,13,Leyendas del Ande,Aventura,Consola,64.0,2540,Victoria
+G0308,2026-09-27,Domingo,J014,15,Batalla Galáctica,Shooter,PC,10.0,0,Derrota
+G0010,2026-09-15,Martes,J028,11,Batalla Galáctica,Shooter,Celular,21.0,2201,Derrota
+G0376,2026-09-03,Jueves,J026,18,,Construcción,Celular,49.0,2877,Abandono
+G0490,2026-10-22,Jueves,J014,15,Batalla Galáctica,Shooter,Celular,46.0,2980,Victoria
+G0486,2026-09-12,Sábado,J020,12,Carreras Turbo,Carreras,Celular,2,0,Victoria
+G0396,2026-09-28,Lunes,J013,14,Carreras Turbo,Carreras,Celular,24.0,1580,Victoria
+G0072,2026-10-20,Martes,J017,18,Fútbol Pro 26,Deportes,Celular,17.0,548,Derrota
+G0192,2026-09-27,Domingo,J022,14,Leyendas del Ande,Aventura,Consola,42.0,1046,Victoria
+G0248,2026-09-27,Domingo,J015,16,Reino de Bloques,Construcción,PC,39.0,2519,Abandono
+G0310,2026-09-22,Martes,J045,10,Leyendas del Ande,Aventura,Celular,48.0,1925,Victoria
+G0081,2026-10-26,Lunes,J058,14,Carreras Turbo,Carreras,PC,2,0,Victoria
+G0470,2026-10-08,Jueves,J007,17,Torre de Puzzles,Puzzle,Celular,32.0,399,Victoria
+G0465,2026-09-14,Lunes,J033,99,Reino de Bloques,Construcción,PC,33.0,1184,Derrota
+G0212,2026-10-24,Sábado,J052,17,Carreras Turbo,Carreras,Celular,7.0,0,Victoria
+G0283,2026-10-25,Domingo,J036,10,Batalla Galáctica,Shooter,celular,18.0,0,Derrota
+G0032,2026-09-19,Sábado,J009,10,Batalla Galáctica,Shooter,Celular,39.0,2306,Victoria
+G0349,2026-09-19,Sábado,J059,15,Torre de Puzzles,Puzzle,Consola,9.0,0,Victoria
+G0276,06/09/2026,Domingo,J034,17,Leyendas del Ande,Aventura,Celular,50.0,2212,Derrota
+G0351,2026-10-14,Miércoles,J048,13,Fútbol Pro 26,Deportes,PC,2,0,Victoria
+G0174,2026-10-03,Sábado,J052,17,Reino de Bloques,Construcción,Celular,40.0,1563,Derrota
+G0227,2026-10-17,Sábado,J036,10,Torre de Puzzles,Puzzle,Celular,24.0,3101,Victoria
+G0182,2026-10-21,Miércoles,J048,13,Leyendas del Ande,Aventura,Celular,43.0,1718,Derrota
+G0113,2026-09-28,Lunes,J027,10,Carreras Turbo,Carreras,Celular,2,1141,Victoria
+G0410,2026-09-21,Lunes,J038,,Fútbol Pro 26,Deportes,Celular,2,1475,Derrota
+G0435,2026-09-09,Miércoles,J012,13,,Carreras,Celular,35.0,1791,Victoria
+G0488,2026-09-08,Martes,J011,12,Fútbol Pro 26,Deportes,PC,17.0,0,Victoria
+G0446,2026-09-09,Miércoles,J012,13,Carreras Turbo,Carreras,Consola,11.0,0,Victoria
+G0275,2026-10-08,Jueves,J056,12,,Aventura,PC,37.0,2608,Derrota
+G0180,2026-10-29,Jueves,J052,17,Batalla Galáctica,Shooter,PC,16.0,1281,Derrota
+G0133,2026-10-23,Viernes,J048,13,Reino de Bloques,Construcción,Consola,22.0,777,Derrota
+G0043,2026-10-29,Jueves,J019,11,Carreras Turbo,Carreras,Celular,29.0,556,Victoria
+G0420,2026-10-16,Viernes,J022,14,Carreras Turbo,Carreras,PC,29.0,784,Derrota
+G0260,2026-09-18,Viernes,J011,12,Torre de Puzzles,Puzzle,Celular,29.0,989,Victoria
+G0196,2026-09-19,Sábado,J050,15,Carreras Turbo,Carreras,PC,14.0,1612,Derrota
+G0316,2026-10-12,Lunes,J038,12,Leyendas del Ande,Aventura,Celular,33.0,962,Victoria
+G0202,2026-09-23,Miércoles,J003,13,Carreras Turbo,Carreras,Celular,6.0,0,Derrota
+G0014,2026-10-22,Jueves,J024,16,Reino de Bloques,Construcción,Celular,35.0,1538,Derrota
+G0062,2026-10-07,Miércoles,J051,16,Leyendas del Ande,Aventura,Consola,45.0,1415,Victoria
+G0206,2026-10-08,Jueves,J048,13,Leyendas del Ande,Aventura,Celular,45.0,1405,Victoria
+G0209,2026-10-13,Martes,J040,14,Fútbol Pro 26,Deportes,Celular,17.0,286,Victoria
+G0253,2026-09-06,Domingo,J023,15,Reino de Bloques,Construcción,Celular,26.0,872,Abandono
+G0407,2026-09-11,Viernes,J041,15,Fútbol Pro 26,Deportes,PC,15.0,0,Victoria
+G0311,2026-10-05,Lunes,J001,11,Carreras Turbo,Carreras,PC,24.0,1949,Victoria
+G0013,2026-10-06,Martes,J013,14,Leyendas del Ande,Aventura,Celular,24.0,891,Victoria
+G0116,2026-09-08,Martes,J051,16,Torre de Puzzles,Puzzle,PC,25.0,760,Derrota
+G0480,2026-09-21,Lunes,J060,16,Batalla Galáctica,Shooter,Celular,12.0,183,Derrota
+G0418,2026-09-09,Miércoles,J051,16,Torre de Puzzles,Puzzle,Consola,18.0,801,Derrota
+G0370,2026-09-23,Miércoles,J014,15,Leyendas del Ande,Aventura,Celular,45.0,3303,Victoria
+G0110,2026-09-23,Miércoles,J026,18,reino de bloques,Construcción,Celular,22.0,910,Derrota
+G0226,2026-10-14,Miércoles,J029,12,Leyendas del Ande,Aventura,Consola,1500,948,Victoria
+G0222,2026-09-03,Jueves,J049,14,Leyendas del Ande,Aventura,PC,29.0,1436,Derrota
+G0386,2026-10-01,Jueves,J040,14,Carreras Turbo,Carreras,Celular,23.0,607,Victoria
+G0496,2026-10-06,Martes,J053,18,Fútbol Pro 26,Deportes,Celular,2,800,Derrota
+G0380,2026-09-06,Domingo,J005,15,Carreras Turbo,Carreras,Celular,2,181,Victoria
+G0270,2026-10-04,Domingo,J009,10,Fútbol Pro 26,Deportes,PC,17.0,1572,Derrota
+G0236,2026-10-22,Jueves,J030,13,Fútbol Pro 26,Deportes,Celular,8.0,0,Derrota
+G0119,2026-10-20,Martes,J006,16,Fútbol Pro 26,Deportes,Consola,29.0,1320,Derrota
+G0323,2026-09-25,Viernes,J017,18,Fútbol Pro 26,Deportes,Celular,19.0,0,Derrota
+G0264,2026-09-04,Viernes,J040,14,Fútbol Pro 26,Deportes,PC,22.0,0,Victoria
+G0345,2026-10-27,Martes,J012,13,Reino de Bloques,Construcción,PC,50.0,2202,Victoria
+G0130,2026-09-14,Lunes,J033,16,Batalla Galáctica,Shooter,Celular,2,0,Derrota
+G0241,2026-10-27,Martes,J047,12,Batalla Galáctica,Shooter,Celular,25.0,936,Derrota
+G0199,2026-09-12,Sábado,J050,15,Torre de Puzzles,Puzzle,Celular,4.0,759,Derrota
+G0489,2026-10-25,Domingo,J020,12,Leyendas del Ande,Aventura,Celular,34.0,2261,Victoria
+G0039,2026-09-23,Miércoles,J058,14,Carreras Turbo,Carreras,Celular,13.0,312,Derrota
+G0208,2026-10-29,Jueves,J022,14,Leyendas del Ande,Aventura,PC,41.0,2067,Victoria
+G0304,2026-09-05,Sábado,J011,,Batalla Galáctica,Shooter,PC,2,0,Derrota
